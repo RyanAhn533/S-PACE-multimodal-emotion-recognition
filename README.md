@@ -29,6 +29,11 @@ Multimodal emotion recognition systems face two fundamental challenges:
 
 ## System Architecture
 
+![SGMT Architecture](docs/architecture.png)
+
+<details>
+<summary>Architecture Text Diagram (click to expand)</summary>
+
 ```
                         ┌──────────────────────────────────────────────────┐
                         │              VisionMER V4 (SGMT)                │
@@ -56,6 +61,7 @@ Multimodal emotion recognition systems face two fundamental challenges:
                         │  Head(4cls)  Head(A,V)    Head(A/V)             │
                         └──────────────────────────────────────────────────┘
 ```
+</details>
 
 ---
 
