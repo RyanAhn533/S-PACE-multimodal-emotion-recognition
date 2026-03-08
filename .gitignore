@@ -1,0 +1,43 @@
+# Experiment History (local archive, not for GitHub)
+experiment_history/
+
+# Data & Checkpoints
+data/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+*.pdf
+
+# Processed data & outputs
+checkpoints*/
+output*/
+results/*.pt
+results/*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
