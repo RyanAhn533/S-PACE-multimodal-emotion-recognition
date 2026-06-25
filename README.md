@@ -249,10 +249,15 @@ python src/preprocessing/preprocess_bio_gafmtf.py \
 ## Citation
 
 ```bibtex
-@article{ahn2025space,
-  title={S-PACE: Sync Physiological Alignment Conditioning Embedding for Robust Multimodal Emotion Recognition},
+@article{ahn2026sgmt,
+  title={SGMT with S-PACE: A Framework for Temporal Alignment and Quality-Aware Multimodal Fusion in Emotion Recognition},
   author={Ahn, Jun-Young and Moorthy, Sathishkumar and Moon, Yeon-kug},
-  journal={Sensors},
-  year={2025}
+  journal={Mathematics},
+  volume={14},
+  number={10},
+  pages={1743},
+  year={2026},
+  publisher={MDPI},
+  doi={10.3390/math14101743}
 }
 ```
