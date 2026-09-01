@@ -2,7 +2,7 @@
 
 > **SGMT (S-PACE Gated Multimodal Transformer)** — End-to-end multimodal emotion recognition system that synchronizes behavioral (facial, vocal) and physiological (EDA, BVP, TEMP) responses through cross-modal alignment and quality-aware fusion.
 
-**Authors:** Jun-Young Ahn, Sathishkumar Moorthy, Yeon-kug Moon
+**Authors:** Jun-Young Ahn, Sathiyamoorthi Arthanari, Sathishkumar Moorthy, Yeon-Kug Moon
 **Affiliation:** Department of AI Data Science, Sejong University, Seoul, South Korea
 
 ---
@@ -24,6 +24,8 @@ Multimodal emotion recognition systems face two fundamental challenges:
 |---------|-------------|------------|-------------|--------------|
 | **K-EmoCon** (6-fold CV) | 62.93% | 73.24% | 93.32% | 62.54% |
 | **KEMDy20** (3-fold LOPPO) | 68.4% | — | — | 44.7% |
+
+> **Note on Valence Acc (93.32%):** internal validation run, not reported in the published paper. The paper (Table 5, K-EmoCon 6-fold GroupKFold) reports Valence **F1 = 86.1 ± 8.5** instead; per-fold values in the detailed table below are also from that internal run and differ slightly from the paper's. Valence labels in K-EmoCon are heavily imbalanced, so Valence Acc alone should not be read as a headline metric.
 
 ---
 
@@ -251,7 +253,7 @@ python src/preprocessing/preprocess_bio_gafmtf.py \
 ```bibtex
 @article{ahn2026sgmt,
   title={SGMT with S-PACE: A Framework for Temporal Alignment and Quality-Aware Multimodal Fusion in Emotion Recognition},
-  author={Ahn, Jun-Young and Moorthy, Sathishkumar and Moon, Yeon-kug},
+  author={Ahn, Jun-Young and Arthanari, Sathiyamoorthi and Moorthy, Sathishkumar and Moon, Yeon-Kug},
   journal={Mathematics},
   volume={14},
   number={10},
